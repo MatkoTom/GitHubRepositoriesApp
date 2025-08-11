@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">GitHub Repositories App</string>
+    <string name="visit_repository">Visit Repository</string>
+    <string name="unable_to_load_data_remote">Unable to load data remote</string>
+    <string name="unable_to_load_data_local">Unable to load data local</string>
+    <string name="owner_avatar">Owner avatar</string>
+    <string name="invalid_url">Invalid URL</string>
+    <string name="repository_details">Repository Details</string>
+    <string name="square">Square</string>
+    <string name="github_repositories">Github Repositories</string>
+    <string name="repository_webpage">Repository WebPage</string>
+    <string name="no_data">No data</string>
+    <string name="ok">OK</string>
+    <string name="no_internet_connection">No internet connection</string>
+</resources>
