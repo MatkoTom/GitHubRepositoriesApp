@@ -21,7 +21,7 @@ class FakeGithubRepositoryImpl @Inject constructor(
             emit(Resource.Loading(true))
             delay(500)
 
-            emit(Resource.Success(data = TestUtils.testRepos))
+            // Add instrumented test to check data on screen
 
             emit(Resource.Loading(false))
         }

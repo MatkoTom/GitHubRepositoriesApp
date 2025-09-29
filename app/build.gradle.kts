@@ -19,7 +19,8 @@ android {
         versionCode = 100001
         versionName = "1.0.0"
 
-        testInstrumentationRunner = "com.tomljanovic.matko.githubrepositoriesapp.CustomHiltTestRunner"
+        testInstrumentationRunner =
+            "com.tomljanovic.matko.githubrepositoriesapp.CustomHiltTestRunner"
     }
 
     buildTypes {
@@ -53,13 +54,20 @@ dependencies {
     implementation(libs.androidx.ui.graphics)
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
-    testImplementation(libs.junit)
-    androidTestImplementation(libs.androidx.junit)
-    androidTestImplementation(libs.androidx.espresso.core)
-    androidTestImplementation(platform(libs.androidx.compose.bom))
-    androidTestImplementation(libs.androidx.ui.test.junit4)
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
+
+    // Testing
+    testImplementation(libs.junit)
+    testImplementation(libs.androidx.junit)
+    testImplementation(libs.androidx.ui.test.junit4)
+
+    androidTestImplementation(libs.androidx.junit)
+    androidTestImplementation(libs.androidx.ui.test.junit4)
+    androidTestImplementation(platform(libs.androidx.compose.bom))
+    androidTestImplementation(libs.androidx.espresso.core)
+    androidTestImplementation(libs.hilt.android.testing)
+    androidTestImplementation(libs.androidx.arch.core.testing)
 
     // Compose dependencies
     implementation(libs.androidx.lifecycle.viewmodel.compose)
@@ -97,8 +105,4 @@ dependencies {
     // Coil - Image Loading
     implementation(libs.coil)
     implementation(libs.coil.networking)
-
-    // Testing
-    androidTestImplementation(libs.hilt.android.testing)
-    androidTestImplementation(libs.androidx.arch.core.testing)
 }

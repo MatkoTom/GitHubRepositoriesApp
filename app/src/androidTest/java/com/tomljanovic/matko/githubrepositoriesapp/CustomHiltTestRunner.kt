@@ -1,9 +1,9 @@
-package com.tomljanovic.matko.githubrepositoriesapp // Use your actual package name
+package com.tomljanovic.matko.githubrepositoriesapp
 
 import android.app.Application
 import android.content.Context
 import androidx.test.runner.AndroidJUnitRunner
-import dagger.hilt.android.testing.HiltTestApplication // Important: use this HiltTestApplication for the type
+import dagger.hilt.android.testing.HiltTestApplication
 
 class CustomHiltTestRunner : AndroidJUnitRunner() {
     override fun newApplication(
