@@ -59,4 +59,10 @@ class GithubRepoViewModelTest {
             )
         }
 
+    @Test
+    fun githubViewModel_whenPopupDismissed_thenErrorTextIsEmpty() {
+        viewModel.dismissPopup()
+        assert(viewModel.repoState.value.error.isEmpty())
+    }
+
 }
